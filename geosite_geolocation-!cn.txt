@@ -934,17 +934,21 @@ adpl.org.hk
 adporn.cc
 adpornu.xyz
 ads-api.duolingo.com
+ads-api.tiktok.com
+ads-api.twitter.com
 ads-gate.wildberries.ru
 ads-img.mozilla.org
 ads-integration.rustore.ru
 ads-media.wildberries.ru
 ads-pixiv.net
+ads-sg.tiktok.com
 ads-twitter.com
 ads.dahlmessenger.com
 ads.icq.com
 ads.mozilla.org
 ads.rustore.ru
 ads.sber.ru
+ads.tiktok.com
 ads.viqeo.tv
 ads.vk.com
 ads.vk.ru
@@ -1788,6 +1792,7 @@ analtime.org
 analvids.com
 analytics-adv.ozon.ru
 analytics-alv.google.com
+analytics-sg.tiktok.com
 analytics-stage.wildberries.ru
 analytics.cloud.unity3d.com
 analytics.facebook.com
@@ -2319,6 +2324,7 @@ applexpo.net
 applezh.com
 applf.com
 applfe.com
+applicationinsights.azure.com
 applicationinsights.io
 applicationinsights.net
 applle.com
@@ -6520,7 +6526,6 @@ dba.dk
 dbgjd.com
 dbmoscow.ru
 dbo-dengi.online
-dc.applicationinsights.azure.com
 dc.services.visualstudio.com
 dcapital.ru
 dcard.cc
@@ -12556,7 +12561,6 @@ imtagram.com
 imtintl.com
 imzog.com
 in-bank.ru
-in.applicationinsights.azure.com
 inaporn.com
 inasian.club
 inbox.ru
@@ -12722,6 +12726,7 @@ instgram.com
 institut-tibetain.org
 instituteofwar.org
 insuyo.xyz
+int-azure-api.net
 intagram.com
 intagrm.com
 intc.com
@@ -14434,7 +14439,6 @@ liuxiaobo.net
 liuxiaotong.com
 live-patreon-marketing.pantheonsite.io
 live-video.net
-live.applicationinsights.azure.com
 live.com
 live.com.au
 live.eu
@@ -16605,6 +16609,7 @@ namethatporn.com
 namethatpornad.com
 namu.wiki
 nan-net.com
+nano.org
 nanopool.org
 nantobank.co.jp
 nanyang.com
@@ -19943,6 +19948,7 @@ regex101.com
 regiongold.com
 registerhulu.com
 registeridm.com
+regprivate.ru
 reiporno.com
 reklama.mail.ru
 relap.mail.ru
@@ -21886,6 +21892,7 @@ starlink.com
 starott.com
 starp2p.com
 starplus.com
+starrails.com
 starship-ent.com
 starsze.icu
 start.com
@@ -21922,6 +21929,8 @@ stats.dev.telega.info
 stats.rustore.ru
 stats.telega.info
 stats.vk-portal.net
+stats.wordpress.com
+stats.wp.com
 statsmakemecry.com
 statuspage.io
 staxus.com
@@ -23800,6 +23809,7 @@ ustream.tv
 usvimosquito.com
 usvimosquitoproject.com
 utdstc.com
+utopia.cool
 utopianpal.com
 uug22.com
 uug23.com
@@ -24519,6 +24529,7 @@ vmwsalesrewards.com
 vmwservices.com
 vmwxw.com
 vnanchoi.ca
+vneshtbank.ru
 vnet.link
 vnware.net
 voa.gov
@@ -25287,6 +25298,7 @@ wilsoncenter.org
 wimpmusic.com
 windows
 windows-int.net
+windows-ppe.net
 windows.com
 windows.net
 windows.nl
